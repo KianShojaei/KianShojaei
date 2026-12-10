@@ -13,6 +13,14 @@
     <a href="mailto:kianshojaei18@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
 
+  <p>
+    <a href="#about">About</a> ·
+    <a href="#research-interests">Research Interests</a> ·
+    <a href="#selected-projects">Selected Projects</a> ·
+    <a href="#publications">Publications</a> ·
+    <a href="#technical-toolkit">Toolkit</a>
+  </p>
+
 </div>
 
 ---
@@ -32,7 +40,7 @@ My experience spans academic research, applied computer vision projects, and sof
 - **Assistive Technologies** — accessible and natural user interaction
 - **Medical Image Analysis** — deep-learning methods for image-based clinical applications
 
-## Selected Research & Projects
+## Selected Projects
 
 ### 1. Gesture-Based Elevator Control System
 
@@ -85,7 +93,7 @@ A structured, notebook-based learning project covering practical computer vision
 
 [Course repository](https://github.com/KianShojaei/applied-computer-vision-python-course)
 
-## Publication
+## Publications
 
 **K. Shojaei and E. Shabaninia.** “Gesture-Based Elevator Control System for Real-Time Floor Selection.” *2025 10th International Congress on Fuzzy and Intelligent Systems (CFIS)*, 2025.
 
