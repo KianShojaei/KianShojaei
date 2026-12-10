@@ -55,7 +55,7 @@ I am currently preparing for research-oriented graduate study and opportunities 
 
 **Authors:** M. Sefatzadeh, M. Ghazvini, E. Shabaninia, and K. Shojaei.
 
-**My contributions:** Research review and evaluation, code and model re-checking, comparison with related sources, extending the study, and revising the manuscript in response to reviewer comments.
+**My contributions:** Critical review and evaluation of the research methodology and experimental results; verification and re-evaluation of the implemented models and code; comparative analysis with related studies; contribution to extending the scope of the study; and substantive manuscript revision in response to reviewers’ comments.
 
 [Read the paper](https://doi.org/10.22111/ijfs.2026.53083.9407)
 
