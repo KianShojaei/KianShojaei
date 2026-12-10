@@ -11,7 +11,7 @@
   <p>
     <a href="#about">About</a> ·
     <a href="#research-interests">Research Interests</a> ·
-    <a href="#publications--research">Publications</a> ·
+    <a href="#publications-and-research">Publications</a> ·
     <a href="#selected-projects">Projects</a> ·
     <a href="#technical-toolkit">Toolkit</a> ·
     <a href="#education">Education</a>
@@ -45,7 +45,7 @@ I am currently preparing for research-oriented graduate study and opportunities 
 
 <sub>Snapshot counts reflect the publications, ongoing research, and selected projects featured in this profile. They are maintained as a concise profile summary, not live GitHub activity metrics.</sub>
 
-## Publications & Research
+## Publications and Research
 
 ### Journal Article · Fourth Author
 
@@ -129,7 +129,7 @@ A touchless drawing application that uses fingertip tracking as a real-time inpu
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" alt="TensorFlow" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat&logo=google&logoColor=white" alt="MediaPipe" />
+  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat" alt="MediaPipe" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
