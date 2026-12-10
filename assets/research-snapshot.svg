@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-labelledby="title desc">
+<title id="title">Research and Development Snapshot</title>
+<desc id="desc">Two published papers, one ongoing first-author research project, and five selected projects.</desc>
+<defs><linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111c30"/><stop offset="1" stop-color="#172f50"/></linearGradient></defs>
+<rect x="1" y="1" width="998" height="188" rx="20" fill="url(#panel)" stroke="#315477" stroke-width="2"/>
+<text x="36" y="42" fill="#e2e8f0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="1.2">RESEARCH &amp; DEVELOPMENT SNAPSHOT</text>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+  <g transform="translate(38 68)"><text x="0" y="57" fill="#7dd3fc" font-size="50" font-weight="700">02</text><text x="2" y="83" fill="#cbd5e1" font-size="15">Published papers</text></g>
+  <path d="M330 75V155" stroke="#47627f" stroke-width="1"/>
+  <g transform="translate(380 68)"><text x="0" y="57" fill="#7dd3fc" font-size="50" font-weight="700">01</text><text x="2" y="83" fill="#cbd5e1" font-size="15">Ongoing research</text></g>
+  <path d="M665 75V155" stroke="#47627f" stroke-width="1"/>
+  <g transform="translate(715 68)"><text x="0" y="57" fill="#7dd3fc" font-size="50" font-weight="700">05</text><text x="2" y="83" fill="#cbd5e1" font-size="15">Selected projects</text></g>
+</g>
+</svg>
