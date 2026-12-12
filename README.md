@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./assets/profile-banner.svg" alt="Kian Shojaei — AI Researcher and Computer Vision Engineer" width="100%" />
+  <img src="./assets/profile-banner.png" alt="Kian Shojaei — AI Researcher and Computer Vision Engineer" width="100%" />
 
   <p>
     <a href="https://www.linkedin.com/in/kianshojaei/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
